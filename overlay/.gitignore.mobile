@@ -1,0 +1,12 @@
+
+# Mobile local build inputs and outputs
+/out/
+/dist/
+/ShadowRecompLib/private/
+/ShadowRecomp/ui/android_boot_image.h
+*.iso
+*.xiso
+*.xbe
+*.apk
+*.keystore
+*.jks

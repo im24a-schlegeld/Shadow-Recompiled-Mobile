@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(ShadowAndroidRenderer LANGUAGES C CXX)
+get_filename_component(SHADOW_ROOT "${CMAKE_CURRENT_LIST_DIR}/../../.." ABSOLUTE)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+set(PLUME_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+add_subdirectory("${SHADOW_ROOT}/thirdparty/plume" plume)
+target_compile_definitions(plume PUBLIC VK_USE_PLATFORM_ANDROID_KHR)

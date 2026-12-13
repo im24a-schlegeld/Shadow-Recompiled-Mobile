@@ -1,0 +1,14 @@
+/work/
+/dist/
+*.iso
+*.xiso
+*.xbe
+*.apk
+*.keystore
+*.jks
+*.zip
+*.so
+*.a
+*.exe
+*.dll
+__pycache__/
